@@ -35,11 +35,17 @@ You need about 3 GB of free space and a graphics card from the last ten years or
 - **Save and load**, with an autosave every five minutes.
 - **Wildlife**, and something large in the woods.
 
-| | |
-|---|---|
-| ![A Riot Grrrls town in the Columbia Gorge](images/town_gorge.jpg) | ![Crater Lake](images/crater_lake.jpg) |
-| ![Freeway Nomads on the river](images/nomad_boats.jpg) | ![A battle at the edge of town](images/battle.jpg) |
-| ![Smith Rock](images/smith_rock.jpg) | |
+<p align="center">
+<img src="images/town_gorge.jpg" alt="A Riot Grrrls town in the Columbia Gorge" width="100%">
+</p>
+<p align="center">
+<img src="images/crater_lake.jpg" alt="Crater Lake" width="49.5%">
+<img src="images/nomad_boats.jpg" alt="Freeway Nomads on the river" width="49.5%">
+</p>
+<p align="center">
+<img src="images/smith_rock.jpg" alt="Smith Rock" width="49.5%">
+<img src="images/battle.jpg" alt="A battle at the edge of town" width="49.5%">
+</p>
 
 ## Good to know
 
