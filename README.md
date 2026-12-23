@@ -37,7 +37,9 @@ You need about 3 GB of free space and a graphics card from the last ten years or
 
 | | |
 |---|---|
-| ![A Riot Grrrls town in the Columbia Gorge](images/town_gorge.jpg) | ![A battle at the edge of town](images/battle.jpg) |
+| ![A Riot Grrrls town in the Columbia Gorge](images/town_gorge.jpg) | ![Crater Lake](images/crater_lake.jpg) |
+| ![Freeway Nomads on the river](images/nomad_boats.jpg) | ![A battle at the edge of town](images/battle.jpg) |
+| ![Smith Rock](images/smith_rock.jpg) | |
 
 ## Good to know
 
