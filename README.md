@@ -36,15 +36,15 @@ You need about 3 GB of free space and a graphics card from the last ten years or
 - **Wildlife**, and something large in the woods.
 
 <p align="center">
-<img src="images/town_gorge.jpg" alt="A Riot Grrrls town in the Columbia Gorge" width="100%">
+<img src="images/coop_portland.jpg" alt="A Co-op town outside Drowned Portland" width="100%">
 </p>
 <p align="center">
-<img src="images/crater_lake.jpg" alt="Crater Lake" width="49.5%">
+<img src="images/town_gorge.jpg" alt="A Riot Grrrls town in the Columbia Gorge" width="49.5%">
 <img src="images/nomad_boats.jpg" alt="Freeway Nomads on the river" width="49.5%">
 </p>
 <p align="center">
+<img src="images/free_state.jpg" alt="A Cascade Free State camp" width="49.5%">
 <img src="images/smith_rock.jpg" alt="Smith Rock" width="49.5%">
-<img src="images/battle.jpg" alt="A battle at the edge of town" width="49.5%">
 </p>
 
 ## Good to know
