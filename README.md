@@ -37,8 +37,10 @@ You need about 3 GB of free space and a graphics card from the last ten years or
 
 | | |
 |---|---|
+| ![A Riot Grrrls town in the Columbia Gorge](images/town_gorge.jpg) | ![A battle at the edge of town](images/battle.jpg) |
+| ![Winter at Timberline](images/town_snow.jpg) | ![Pick your people and your map](images/new_skirmish.jpg) |
 | ![Crater Lake](images/craterlake.jpg) | ![Columbia Gorge](images/gorge.jpg) |
-| ![Timberline](images/timberline.jpg) | ![Drowned Portland](images/portland.jpg) |
+| ![Oregon Coast](images/coast.jpg) | ![Drowned Portland](images/portland.jpg) |
 
 ## Good to know
 
