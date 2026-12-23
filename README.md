@@ -2,7 +2,7 @@
 
 A real-time strategy game set in the Pacific Northwest after the collapse. Build a camp, feed your people, and out-build the neighbors. It is slow on purpose: defending and building are real strategies, and you never need fast fingers.
 
-![Drowned Portland](images/portland.jpg)
+![Home screen](images/menu.jpg)
 
 ## Download
 
@@ -22,8 +22,13 @@ You need about 3 GB of free space and a graphics card from the last ten years or
 
 ## What's in it
 
-- **Two factions:** the Co-op (mutual aid, kombucha, very long meetings) and the Cascade Free State (flags on everything, a truck for every mood). Both get teased equally.
+- **Four factions:** everybody gets teased equally.
+  - **The Co-op:** mutual aid, kombucha, very long meetings
+  - **Cascade Free State:** flags on everything, a truck for every mood
+  - **Freeway Nomads:** van-life influencers and coin prophets on a dead freeway
+  - **Riot Grrrls:** they took over a block of old Portland houses in the nineties and never gave it back
 - **Ten maps:** Zigzag, Painted Hills, Timberline, Columbia Gorge, Oregon Coast, Smith Rock, Alvord Desert, Owyhee Canyonlands, Crater Lake and Drowned Portland.
+- **Sound and music**, with a slider for each in Options.
 - **Boats:** docks, fishing boats, transports and gunboats on the maps with big water.
 - **One computer opponent**, from Easy to Brutal.
 - **Help for new players:** a short goal list in your first matches, tips when you need them, and a How to Play page. You can turn it all off in Options.
@@ -33,14 +38,14 @@ You need about 3 GB of free space and a graphics card from the last ten years or
 | | |
 |---|---|
 | ![Crater Lake](images/craterlake.jpg) | ![Columbia Gorge](images/gorge.jpg) |
-| ![Timberline](images/timberline.jpg) | ![Painted Hills](images/paintedhills.jpg) |
+| ![Timberline](images/timberline.jpg) | ![Drowned Portland](images/portland.jpg) |
 
 ## Good to know
 
-This is a free demo and still in the works. There is no sound yet and no multiplayer, and balance will change. Saved games may stop working when a new version comes out. Found a problem? Open an [issue](../../issues). If the game gets slow, please attach the file `perf.log`: on Windows it is in `%APPDATA%\Godot\app_userdata\Cascadia`, on a Mac in `~/Library/Application Support/Godot/app_userdata/Cascadia`. It only holds speed numbers and what kind of computer you have, and the game never sends it anywhere by itself.
+This is a free demo and still in the works. There is no multiplayer yet, and balance will change. Saved games may stop working when a new version comes out. Found a problem? Open an [issue](../../issues). If the game gets slow, please attach the file `perf.log`: on Windows it is in `%APPDATA%\Godot\app_userdata\Cascadia`, on a Mac in `~/Library/Application Support/Godot/app_userdata/Cascadia`. It only holds speed numbers and what kind of computer you have, and the game never sends it anywhere by itself.
 
 ## Credits
 
-Made with the [Godot Engine](https://godotengine.org) (MIT license) and [Terrain3D](https://github.com/TokisanGames/Terrain3D) (MIT license). Many 3D models were made with Meshy. Some map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright); elevation data from the U.S. Geological Survey.
+Made with the [Godot Engine](https://godotengine.org) (MIT license) and [Terrain3D](https://github.com/TokisanGames/Terrain3D) (MIT license). Many 3D models were made with Meshy, and the sound effects and music with ElevenLabs. Fonts: Pacifico, National Park and Jost (SIL Open Font License). Some map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright); elevation data from the U.S. Geological Survey.
 
 Cascadia is satire. Its factions and events are made up, and it isn't connected to any real group, company or place shown in it. The game is free to download and play; please don't sell it or reuse its art.
