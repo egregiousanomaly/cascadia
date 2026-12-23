@@ -20,35 +20,14 @@ Get the newest version from the **[Releases page](../../releases/latest)**.
 
 You need about 3 GB of free space and a graphics card from the last ten years or so. The first time you open a map it can take up to a minute. After that it takes seconds.
 
-## Your first 10 minutes
-
-1. In the main menu pick **New Skirmish**, any map, and the **Easy** opponent.
-2. You start with a Camp Center, a few workers and a bike scout. **Left-click** selects, **right-click** gives orders.
-3. Send workers to berries for food, and to trees for wood.
-4. Click the Camp Center and train more workers. Keep doing this. More workers is how you win.
-5. Build a **House** before you run out of room for people.
-6. Build a **Farm**, or fish, before the berries run out.
-7. Build a **Muster Yard** and train militia. Add rifle scouts behind them: the two together beat either one alone.
-8. Send the bike scout to find the other camp.
-9. Expect a small raid sooner or later. Your Camp Center shoots back, and a Lookout Tower helps a lot.
-
-| Do this | With |
-|---|---|
-| Move the camera | W A S D, or push the mouse to the screen edge |
-| Turn the camera | Q and E |
-| Zoom | mouse wheel or pinch |
-| Next worker with nothing to do | . (period) |
-| Go home | Backspace |
-| Menu and full list of keys | Esc |
-
-You win by destroying the other side's Camp Center and every building that trains units.
-
 ## What's in it
 
 - **Two factions:** the Co-op (mutual aid, kombucha, very long meetings) and the Cascade Free State (flags on everything, a truck for every mood). Both get teased equally.
 - **Ten maps:** Zigzag, Painted Hills, Timberline, Columbia Gorge, Oregon Coast, Smith Rock, Alvord Desert, Owyhee Canyonlands, Crater Lake and Drowned Portland.
 - **Boats:** docks, fishing boats, transports and gunboats on the maps with big water.
 - **One computer opponent**, from Easy to Brutal.
+- **Help for new players:** a short goal list in your first matches, tips when you need them, and a How to Play page. You can turn it all off in Options.
+- **Save and load**, with an autosave every five minutes.
 - **Wildlife**, and something large in the woods.
 
 | | |
@@ -58,7 +37,7 @@ You win by destroying the other side's Camp Center and every building that train
 
 ## Good to know
 
-This is an early playtest. There is no sound yet, no multiplayer and no saved games, and balance will change. The Windows version is built on a Mac and has had little testing. Found a problem? Open an [issue](../../issues).
+This is a free demo and still in the works. There is no sound yet and no multiplayer, and balance will change. Saved games may stop working when a new version comes out. Found a problem? Open an [issue](../../issues). If the game gets slow, please attach the file `perf.log`: on Windows it is in `%APPDATA%\Godot\app_userdata\Cascadia`, on a Mac in `~/Library/Application Support/Godot/app_userdata/Cascadia`. It only holds speed numbers and what kind of computer you have, and the game never sends it anywhere by itself.
 
 ## Credits
 
