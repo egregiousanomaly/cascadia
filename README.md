@@ -18,7 +18,7 @@ Get the newest version from the **[Releases page](../../releases/latest)**.
 2. Double-click **CascadiaPlaytest.exe**.
 3. If Windows says it protected your PC, click **More info**, then **Run anyway**.
 
-You need about 3 GB of free space and a graphics card from the last ten years or so. The first time you open a map it can take up to a minute. After that it takes seconds.
+You need about 6 GB of free space to unzip it (3 GB after you delete the zip) and a graphics card from the last ten years or so. The first time you open a map it can take a minute or two. After that it takes seconds.
 
 ## What's in it
 
@@ -27,10 +27,10 @@ You need about 3 GB of free space and a graphics card from the last ten years or
   - **Cascade Free State:** flags on everything, a truck for every mood
   - **Freeway Nomads:** van-life influencers and coin prophets on a dead freeway
   - **Riot Grrrls:** they took over a block of old Portland houses in the nineties and never gave it back
-- **Ten maps:** Zigzag, Painted Hills, Timberline, Columbia Gorge, Oregon Coast, Smith Rock, Alvord Desert, Owyhee Canyonlands, Crater Lake and Drowned Portland.
+- **Twelve maps:** Zigzag, Painted Hills, Timberline, Columbia Gorge, Oregon Coast, Smith Rock, Alvord Desert, Owyhee Canyonlands, Crater Lake, Drowned Portland, Sisters and Beaverton, the suburb lost to the beavers.
 - **Sound and music**, with a slider for each in Options.
 - **Boats:** docks, fishing boats, transports and gunboats on the maps with big water.
-- **One computer opponent**, from Easy to Brutal.
+- **One computer opponent** on Easy, Normal or Hard. It gets no bonuses and can't see through the fog, and it gives up when it is beaten.
 - **Help for new players:** a short goal list in your first matches, tips when you need them, and a How to Play page. You can turn it all off in Options.
 - **Save and load**, with an autosave every five minutes.
 - **Wildlife**, and something large in the woods.
